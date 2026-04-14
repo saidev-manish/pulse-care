@@ -1,0 +1,12 @@
+{
+  "name": "pulse-care-backend",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "cd supabase && npx supabase start",
+    "stop": "cd supabase && npx supabase stop",
+    "status": "cd supabase && npx supabase status",
+    "db:push": "cd supabase && npx supabase db push",
+    "db:reset": "cd supabase && npx supabase db reset"
+  }
+}

@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 215 25% 15%;
+    --surface: 15 40% 98%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 15%;
+
+    --primary: 330 81% 96%;
+    --primary-foreground: 330 40% 30%;
+    --primary-hover: 330 70% 92%;
+
+    --secondary: 252 56% 98%;
+    --secondary-foreground: 252 30% 30%;
+
+    --muted: 210 20% 96%;
+    --muted-foreground: 215 14% 47%;
+
+    --accent: 142 76% 95%;
+    --accent-foreground: 142 40% 25%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 0 0% 94%;
+    --input: 0 0% 94%;
+    --ring: 330 60% 70%;
+
+    --radius: 1rem;
+
+    --lavender: 252 56% 98%;
+    --peach: 15 40% 98%;
+    --wellness-green: 142 76% 95%;
+    --soft-pink: 330 81% 96%;
+    --pink-ring: 330 60% 80%;
+
+    --shadow-card: 0 0 0 1px rgba(0,0,0,.03), 0 2px 4px rgba(0,0,0,.05), 0 12px 24px -12px rgba(0,0,0,.05);
+    --shadow-hover: 0 0 0 1px rgba(0,0,0,.03), 0 4px 8px rgba(0,0,0,.08), 0 16px 32px -12px rgba(0,0,0,.08);
+
+    --sidebar-background: 15 40% 98%;
+    --sidebar-foreground: 215 25% 15%;
+    --sidebar-primary: 330 40% 30%;
+    --sidebar-primary-foreground: 330 81% 96%;
+    --sidebar-accent: 330 81% 96%;
+    --sidebar-accent-foreground: 330 40% 30%;
+    --sidebar-border: 0 0% 94%;
+    --sidebar-ring: 330 60% 70%;
+
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+  }
+
+  .dark {
+    --background: 220 20% 8%;
+    --foreground: 210 20% 92%;
+    --surface: 220 18% 12%;
+
+    --card: 220 18% 12%;
+    --card-foreground: 210 20% 92%;
+
+    --popover: 220 18% 12%;
+    --popover-foreground: 210 20% 92%;
+
+    --primary: 330 40% 25%;
+    --primary-foreground: 330 81% 96%;
+    --primary-hover: 330 40% 30%;
+
+    --secondary: 252 20% 18%;
+    --secondary-foreground: 252 56% 90%;
+
+    --muted: 220 15% 18%;
+    --muted-foreground: 215 14% 60%;
+
+    --accent: 142 30% 18%;
+    --accent-foreground: 142 76% 90%;
+
+    --destructive: 0 62% 31%;
+    --destructive-foreground: 210 20% 92%;
+
+    --border: 220 15% 18%;
+    --input: 220 15% 18%;
+    --ring: 330 40% 40%;
+
+    --lavender: 252 20% 15%;
+    --peach: 15 20% 12%;
+    --wellness-green: 142 30% 15%;
+    --soft-pink: 330 30% 18%;
+    --pink-ring: 330 30% 35%;
+
+    --sidebar-background: 220 18% 10%;
+    --sidebar-foreground: 210 20% 92%;
+    --sidebar-primary: 330 81% 96%;
+    --sidebar-primary-foreground: 330 40% 25%;
+    --sidebar-accent: 330 30% 18%;
+    --sidebar-accent-foreground: 330 81% 96%;
+    --sidebar-border: 220 15% 18%;
+    --sidebar-ring: 330 40% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .card-shadow {
+    box-shadow: var(--shadow-card);
+  }
+  .card-shadow-hover {
+    box-shadow: var(--shadow-hover);
+  }
+  .text-label {
+    @apply text-xs font-semibold uppercase tracking-wider text-muted-foreground;
+  }
+  .wellness-transition {
+    transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "pulse-care-workspace",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "start \"pulse-backend\" cmd /c \"npm run dev:backend\" && npm run dev:frontend",
+    "build": "npm run build:frontend",
+    "test": "npm run test:frontend",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "test:frontend": "npm --prefix frontend run test",
+    "dev:mobile": "npm --prefix mobile run start",
+    "dev:backend": "npm --prefix backend run dev",
+    "stop:backend": "npm --prefix backend run stop",
+    "status:backend": "npm --prefix backend run status",
+    "db:push": "npm --prefix backend run db:push",
+    "db:reset": "npm --prefix backend run db:reset"
+  }
+}
